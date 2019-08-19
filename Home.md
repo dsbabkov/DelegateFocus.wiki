@@ -1,0 +1,1 @@
+![](http://www.prog.org.ru/index.php?action=dlattach;topic=32470.0;attach=9653;image)
